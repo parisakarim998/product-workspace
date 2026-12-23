@@ -11,6 +11,6 @@ One source of truth for product, engineering, design and founders.
 | [05 Launch Playbook](05-launch-playbook/README.md) | Rollout, comms, rollback | Launch checklist |
 
 ## Working rules
-- Every document has an **Owner**, **Status** (Draft / In review / Approved / Archived) and **Last updated** date.
-- Decisions are written into the relevant document, not left in chat.
-- To start a document, copy the template and rename it `YYYY-MM-short-name.md`.
+ - Every document opens with a 3-bullet TL;DR and should be readable in under 3 minutes.
+- All numbers in this workspace are synthetic training scenarios, not real company data.
+- Major choices go in the [Decision Log](decision-log.md).
