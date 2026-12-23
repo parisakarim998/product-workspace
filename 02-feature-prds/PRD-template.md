@@ -3,7 +3,9 @@
 **Owner:** · **Eng lead:** · **Design lead:** · **Status:** Draft · **Last updated:**
 
 ## TL;DR
-_2–3 sentences: what we are building, for whom, and why now._
+- **What:** _what we are building_
+- **For whom:** _the target user_
+- **Why now:** _the problem and expected result_
 
 ## Problem Statement
 _What hurts today? Add evidence (research, data, support tickets). Describe the problem, not the solution._
