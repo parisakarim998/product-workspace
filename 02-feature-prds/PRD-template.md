@@ -1,6 +1,8 @@
+`Status: Draft | Owner: Parisa Karim | Primary Metric: _metric this feature moves_ | Guardrail: _what must not get worse_ | Last Updated: 2026-12-24`
+
 # PRD: _Feature name_
 
-**Owner:** · **Eng lead:** · **Design lead:** · **Status:** Draft · **Last updated:**
+**Eng lead:** · **Design lead:** · **Related experiment:**
 
 ## TL;DR
 - **What:** _what we are building_
@@ -27,6 +29,13 @@ _What hurts today? Add evidence (research, data, support tickets). Describe the 
 |---|---|---|---|---|
 | Success | | | | |
 | Guardrail | | | Must not exceed / fall below: | |
+
+## Rollout Plan
+| Stage | Audience | Move forward when |
+|---|---|---|
+| Internal | Our team | No blocking bugs |
+| Beta | 10% of users | Guardrails hold for 1 week |
+| General | All users | Beta goals met |
 
 ## Open Questions
 - _Question, owner, due date_
