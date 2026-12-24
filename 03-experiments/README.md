@@ -1,4 +1,4 @@
-`Status: Draft | Owner: Parisa karim | Primary Metric: Verified graduates shortlisted | Guardrail: Employer satisfaction stays at 4/5 or higher | Last Updated: 2026-12-24`
+`Status: Draft | Owner: Parisa Karim | Primary Metric: Verified graduates shortlisted | Guardrail: Employer satisfaction stays at 4/5 or higher | Last Updated: 2026-12-24`
 
 # 03 Experiments
 
@@ -11,4 +11,4 @@ Copy the [Experiment Brief Template](experiment-brief-template.md) and log each 
 
 | Experiment | Owner | Dates | Decision | Learning |
 |---|---|---|---|---|
-| Referral loop test (example) | Parisa karim| Jan 2027 | Hold | Waiting for results |
+| Referral loop test (example) | Parisa Karim| Jan 2027 | Hold | Waiting for results |
